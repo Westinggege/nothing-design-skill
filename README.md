@@ -54,3 +54,39 @@ Each script is independent. No unified guarantee.
 Read source code before running.
 ## 📄 License
 MIT
+
+
+## Mobile Push Notifications
+
+nothing-design-skill supports APNs (iOS) + FCM (Android).
+
+### Configure
+```yaml
+repo:
+  push:
+    apns:
+      team-id: ABCDE12345
+      key-id: 67890ABCDE
+      private-key: ${APNS_PRIVATE_KEY_PATH}
+      topic: com.example.nothing-design-skill
+    fcm:
+      server-key: ${FCM_SERVER_KEY}
+```
+
+### Send
+```java
+pushService.send(PushMessage.builder()
+    .userIds(List.of("user-42", "user-43"))
+    .title("New message")
+    .body("Alice sent you a message")
+    .data(Map.of("deepLink", "/messages/thread-7"))
+    .build());
+```
+
+### Rate Limits
+| Provider | Daily | Per Request |
+|----------|-------|-------------|
+| APNs | Unlimited | 5000 |
+| FCM | Unlimited | 500 |
+
+Use Firebase Admin SDK for Android — more reliable than raw FCM HTTP.
