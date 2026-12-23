@@ -47,3 +47,10 @@ Made by [@dominikmartn](https://x.com/dominikmartn) · [dominikmart.in](https://
 - **[Ocelli](https://ocelli.app/?utm_source=github&utm_medium=readme&utm_campaign=nothing-design-skill)** · Meeting notes and dictation for your Mac
 - **[hue](https://hueapp.io/?utm_source=github&utm_medium=readme&utm_campaign=nothing-design-skill)** · Drop a brand link, name or screenshot and it one shots a full design system
 - **[Harp](https://github.com/dominikmartn/harp)** · Many Claude Code and Codex agents side by side, one sidebar tells you which one needs you
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
