@@ -90,3 +90,10 @@ pushService.send(PushMessage.builder()
 | FCM | Unlimited | 500 |
 
 Use Firebase Admin SDK for Android — more reliable than raw FCM HTTP.
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
